@@ -1,0 +1,13 @@
+[wallet]
+auto_approve_max_amount = 0.005
+daily_limit = 0.05
+require_confirm_above = 0.01
+trusted_contracts = ["0x123...", "0xabc..."]
+trusted_addresses = ["0xdef..."]
+
+[api_keys]
+auto_approve_services = ["openai", "anthropic", "github", "stripe"]
+
+[general]
+log_all_auto_actions = true
+emergency_pause = false

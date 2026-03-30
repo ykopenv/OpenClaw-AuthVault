@@ -1,0 +1,8 @@
+.data/
+zig-out/
+zig-cache/
+.zig-cache/
+authvault.sock
+authvault.out.log
+authvault.err.log
+*.exe
